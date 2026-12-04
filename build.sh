@@ -51,6 +51,7 @@ export BRANCH=android14-6.1
 export KMI_GENERATION=11
 
 CONFIG_FRAGMENTS=(
+    "$ROOT_DIR/arch/arm64/configs/droidspaces.fragment"
     "$ROOT_DIR/arch/arm64/configs/vendor/pineapple_GKI.config"
     "$ROOT_DIR/arch/arm64/configs/vendor/oplus/pineapple_GKI.config"
 )
